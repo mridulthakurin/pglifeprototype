@@ -1,0 +1,297 @@
+/* =====================================
+   PG LIFE - DASHBOARD
+   ===================================== */
+
+body {
+    background-color: #f7f7f7;
+    font-family: "Open Sans", sans-serif;
+}
+
+
+/* Dashboard container */
+
+.dashboard-container {
+    min-height: 650px;
+    padding: 40px 0 70px;
+}
+
+
+/* Dashboard heading */
+
+.dashboard-heading {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+
+/* Profile card */
+
+.profile-card {
+    background-color: #ffffff;
+    padding: 25px;
+
+    display: flex;
+    align-items: center;
+
+    border-radius: 2px;
+
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16),
+                0 2px 10px 0 rgba(0, 0, 0, 0.12);
+
+    margin-bottom: 40px;
+}
+
+
+/* Profile image */
+
+.profile-image-container {
+    width: 120px;
+    text-align: center;
+}
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+
+/* Profile information */
+
+.profile-details {
+    flex-grow: 1;
+    padding-left: 25px;
+}
+
+.profile-details h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.profile-details p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.profile-details p i {
+    width: 20px;
+    color: #555555;
+}
+
+
+/* Edit button */
+
+.profile-edit {
+    padding-left: 20px;
+}
+
+
+/* Section heading */
+
+.section-heading {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+/* Property card */
+
+.property-card {
+    background-color: #ffffff;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 2px;
+
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16),
+                0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+
+.property-card:hover {
+    box-shadow: 0 5px 11px 0 rgba(0, 0, 0, 0.18),
+                0 4px 15px 0 rgba(0, 0, 0, 0.15);
+}
+
+
+/* Property image */
+
+.property-image {
+    text-align: center;
+}
+
+.property-image img {
+    width: 100%;
+    max-width: 300px;
+    height: 190px;
+
+    object-fit: cover;
+}
+
+
+/* Property details */
+
+.property-details {
+    padding: 10px 15px;
+}
+
+.property-name {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.property-address {
+    color: #777777;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+
+/* Gender */
+
+.property-gender img {
+    width: 40px;
+    margin-bottom: 10px;
+}
+
+
+/* Rating */
+
+.property-rating {
+    margin-bottom: 12px;
+}
+
+.property-rating i {
+    color: #EA322E;
+    font-size: 12px;
+    margin-right: 3px;
+}
+
+.property-rating span {
+    color: #666666;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+
+/* Rent */
+
+.property-rent {
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 15px;
+}
+
+.rent {
+    font-size: 20px;
+    font-weight: 700;
+
+    margin-right: 10px;
+}
+
+.rent-unit {
+    color: #777777;
+    font-size: 12px;
+}
+
+
+/* Property button */
+
+.property-button {
+    text-align: right;
+}
+
+.property-button .btn {
+    width: 150px;
+    border-radius: 0;
+}
+
+
+/* No property */
+
+.no-property {
+    text-align: center;
+
+    padding: 50px 0;
+}
+
+.no-property i {
+    font-size: 50px;
+    color: #777777;
+    margin-bottom: 15px;
+}
+
+.no-property p {
+    font-size: 20px;
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   MOBILE
+   ===================================== */
+
+@media (max-width: 768px) {
+
+    .dashboard-container {
+        padding: 25px 0 50px;
+    }
+
+    .dashboard-heading {
+        font-size: 24px;
+    }
+
+
+    .profile-card {
+        display: block;
+        text-align: center;
+    }
+
+    .profile-image-container {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .profile-details {
+        padding-left: 0;
+    }
+
+    .profile-details h2 {
+        font-size: 20px;
+    }
+
+    .profile-edit {
+        padding-left: 0;
+        margin-top: 20px;
+    }
+
+
+    .property-image {
+        padding-bottom: 15px;
+    }
+
+    .property-image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .property-details {
+        padding: 10px 0;
+    }
+
+    .property-button {
+        text-align: left;
+    }
+
+}

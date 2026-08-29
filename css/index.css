@@ -1,0 +1,210 @@
+/* ================================
+   PG LIFE - HOME PAGE
+   ================================ */
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background-color: #ffffff;
+}
+
+
+/* ================================
+   HERO SECTION
+   ================================ */
+
+.hero-section {
+    height: 500px;
+    background-image: url("../img/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.search-container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.search-container .form-control {
+    height: 50px;
+    border-radius: 3px 0 0 3px;
+    font-size: 15px;
+}
+
+.search-container .btn {
+    height: 50px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+
+/* ================================
+   SECTION TITLE
+   ================================ */
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    color: #333333;
+}
+
+
+/* ================================
+   CITY SECTION
+   ================================ */
+
+.city-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-bottom: 70px;
+}
+
+.city-card {
+    width: 150px;
+    text-align: center;
+}
+
+.city-card a {
+    text-decoration: none;
+    color: #333333;
+}
+
+.city-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.city-card img:hover {
+    transform: scale(1.08);
+}
+
+.city-name {
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+
+/* ================================
+   WHY PGLIFE
+   ================================ */
+
+.why-pglife {
+    background-color: #f7f7f7;
+    padding: 10px 0 60px;
+}
+
+.feature {
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #eeeeee;
+
+    font-size: 30px;
+    color: #007bff;
+}
+
+.feature h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ================================
+   MOBILE
+   ================================ */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        height: 430px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .search-container {
+        width: 95%;
+    }
+
+    .city-container {
+        gap: 20px;
+    }
+
+    .city-card {
+        width: 130px;
+    }
+
+    .city-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .section-title {
+        font-size: 24px;
+        margin-top: 35px;
+        margin-bottom: 30px;
+    }
+
+}

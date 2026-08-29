@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Dashboard | PG Life</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <link href="https://use.fontawesome.com/releases/v5.11.2/css/all.css"
+        rel="stylesheet" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <link href="css/common.css" rel="stylesheet" />
+    <link href="css/dashboard.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header sticky-top">
+
+        <nav class="navbar navbar-expand-md navbar-light">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" alt="PG Life">
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-toggle="collapse"
+                data-target="#my-navbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end"
+                id="my-navbar">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home"></i>
+                            Home
+                        </a>
+                    </li>
+
+                    <div class="nav-vl"></div>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="fas fa-user"></i>
+                            Profile
+                        </a>
+                    </li>
+
+                    <div class="nav-vl"></div>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="fas fa-sign-out-alt"></i>
+                            Logout
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+
+    <!-- Dashboard -->
+    <div class="dashboard-container">
+
+        <div class="page-container">
+
+            <div class="dashboard-heading">
+                Dashboard
+            </div>
+
+
+            <!-- User Profile -->
+            <div class="profile-card">
+
+                <div class="profile-image-container">
+
+                    <img src="img/man.png"
+                        alt="Profile"
+                        class="profile-image">
+
+                </div>
+
+                <div class="profile-details">
+
+                    <h2>Mridul Thakur</h2>
+
+                    <p>
+                        <i class="fas fa-envelope"></i>
+                        mridul@example.com
+                    </p>
+
+                    <p>
+                        <i class="fas fa-phone"></i>
+                        9876543210
+                    </p>
+
+                    <p>
+                        <i class="fas fa-university"></i>
+                        Himachal Pradesh Technical University
+                    </p>
+
+                </div>
+
+                <div class="profile-edit">
+
+                    <button class="btn btn-primary">
+                        <i class="fas fa-edit"></i>
+                        Edit Profile
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Interested Properties -->
+            <div class="section-heading">
+                My Interested Properties
+            </div>
+
+
+            <div class="property-card">
+
+                <div class="row">
+
+                    <div class="col-md-4">
+
+                        <div class="property-image">
+
+                            <img src="img/properties/1/1d4f0757fdb86d5f.jpg"
+                                alt="Ganpati Paying Guest">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-md-8">
+
+                        <div class="property-details">
+
+                            <div class="property-name">
+                                Ganpati Paying Guest
+                            </div>
+
+                            <div class="property-address">
+                                Borivali East, Mumbai - 400066
+                            </div>
+
+                            <div class="property-gender">
+
+                                <img src="img/unisex.png"
+                                    alt="Unisex">
+
+                            </div>
+
+                            <div class="property-rating">
+
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+
+                                <span>
+                                    4.8
+                                </span>
+
+                            </div>
+
+                            <div class="property-rent">
+
+                                <span class="rent">
+                                    Rs 8,500/-
+                                </span>
+
+                                <span class="rent-unit">
+                                    per month
+                                </span>
+
+                            </div>
+
+                            <div class="property-button">
+
+                                <a href="property_detail.html"
+                                    class="btn btn-primary">
+
+                                    View Property
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Second Property -->
+            <div class="property-card">
+
+                <div class="row">
+
+                    <div class="col-md-4">
+
+                        <div class="property-image">
+
+                            <img src="img/properties/2/1d4f0757fdb86d5f.jpg"
+                                alt="Navkar Paying Guest">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-md-8">
+
+                        <div class="property-details">
+
+                            <div class="property-name">
+                                Navkar Paying Guest
+                            </div>
+
+                            <div class="property-address">
+                                Andheri East, Mumbai - 400069
+                            </div>
+
+                            <div class="property-gender">
+
+                                <img src="img/unisex.png"
+                                    alt="Unisex">
+
+                            </div>
+
+                            <div class="property-rating">
+
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+
+                                <span>
+                                    4.2
+                                </span>
+
+                            </div>
+
+                            <div class="property-rent">
+
+                                <span class="rent">
+                                    Rs 7,500/-
+                                </span>
+
+                                <span class="rent-unit">
+                                    per month
+                                </span>
+
+                            </div>
+
+                            <div class="property-button">
+
+                                <a href="property_list.html"
+                                    class="btn btn-primary">
+
+                                    View Property
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- No Properties Message -->
+            <div class="no-property">
+
+                <i class="fas fa-home"></i>
+
+                <p>
+                    Looking for a PG?
+                </p>
+
+                <a href="index.html"
+                    class="btn btn-primary">
+
+                    Find a PG
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <div class="footer">
+
+        <div class="page-container footer-container">
+
+            <div class="footer-cities">
+
+                <div class="footer-city">
+                    <a href="property_list.html">
+                        PG in Delhi
+                    </a>
+                </div>
+
+                <div class="footer-city">
+                    <a href="property_list.html">
+                        PG in Mumbai
+                    </a>
+                </div>
+
+                <div class="footer-city">
+                    <a href="property_list.html">
+                        PG in Bangalore
+                    </a>
+                </div>
+
+                <div class="footer-city">
+                    <a href="property_list.html">
+                        PG in Hyderabad
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="footer-copyright">
+                © 2020 Copyright PG Life
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+</body>
+
+</html>

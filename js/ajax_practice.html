@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>AJAX Practice</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 25px;
+        }
+
+        .property {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .property h3 {
+            margin-top: 0;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AJAX Practice</h1>
+
+        <p>
+            Click the button to fetch property data from PHP.
+        </p>
+
+        <button id="load-properties">
+            Load Properties
+        </button>
+
+        <div id="result">
+            Properties will appear here.
+        </div>
+
+    </div>
+
+
+    <script>
+
+        document.getElementById("load-properties").addEventListener(
+            "click",
+            function () {
+
+                var result = document.getElementById("result");
+
+                result.innerHTML = "Loading properties...";
+
+
+                var xhr = new XMLHttpRequest();
+
+
+                xhr.open(
+                    "GET",
+                    "../api/get_properties_by_city.php?city_id=1",
+                    true
+                );
+
+
+                xhr.onload = function () {
+
+                    if (xhr.status === 200) {
+
+                        var properties = JSON.parse(xhr.responseText);
+
+                        result.innerHTML = "";
+
+
+                        if (properties.length === 0) {
+
+                            result.innerHTML =
+                                "No properties found.";
+
+                            return;
+
+                        }
+
+
+                        properties.forEach(function (property) {
+
+                            var div = document.createElement("div");
+
+                            div.className = "property";
+
+
+                            div.innerHTML =
+                                "<h3>" +
+                                property.name +
+                                "</h3>" +
+
+                                "<p>" +
+                                property.address +
+                                "</p>" +
+
+                                "<p>" +
+                                property.description +
+                                "</p>" +
+
+                                "<p><strong>Rent:</strong> ₹" +
+                                property.rent +
+                                "</p>" +
+
+                                "<p><strong>Rating:</strong> " +
+                                property.rating +
+                                "</p>";
+
+
+                            result.appendChild(div);
+
+                        });
+
+                    } else {
+
+                        result.innerHTML =
+                            "Unable to load property data.";
+
+                    }
+
+                };
+
+
+                xhr.onerror = function () {
+
+                    result.innerHTML =
+                        "An error occurred while connecting to the server.";
+
+                };
+
+
+                xhr.send();
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>

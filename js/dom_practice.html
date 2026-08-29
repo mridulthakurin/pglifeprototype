@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>DOM Practice</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        #output {
+            margin-top: 25px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            min-height: 30px;
+        }
+
+        .highlight {
+            color: blue;
+            font-weight: bold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 id="heading">DOM Practice</h1>
+
+        <p id="message">
+            This paragraph will be changed using JavaScript.
+        </p>
+
+        <button id="change-text">
+            Change Text
+        </button>
+
+        <button id="change-heading">
+            Change Heading
+        </button>
+
+        <button id="change-style">
+            Change Style
+        </button>
+
+        <button id="add-content">
+            Add Content
+        </button>
+
+        <div id="output">
+            Output will appear here.
+        </div>
+
+    </div>
+
+
+    <script>
+
+        // Select elements from the HTML document
+
+        var heading = document.getElementById("heading");
+
+        var message = document.getElementById("message");
+
+        var output = document.getElementById("output");
+
+
+        // Change paragraph text
+
+        document.getElementById("change-text").addEventListener(
+            "click",
+            function () {
+
+                message.innerHTML =
+                    "The paragraph text was changed using the DOM.";
+
+            }
+        );
+
+
+        // Change heading
+
+        document.getElementById("change-heading").addEventListener(
+            "click",
+            function () {
+
+                heading.innerHTML =
+                    "DOM is Working!";
+
+            }
+        );
+
+
+        // Change CSS using JavaScript
+
+        document.getElementById("change-style").addEventListener(
+            "click",
+            function () {
+
+                message.classList.add("highlight");
+
+            }
+        );
+
+
+        // Add new content
+
+        document.getElementById("add-content").addEventListener(
+            "click",
+            function () {
+
+                output.innerHTML =
+                    "New content has been added using JavaScript.";
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>

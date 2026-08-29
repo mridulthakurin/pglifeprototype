@@ -1,0 +1,81 @@
+```css
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    font-family: "Open Sans", Arial, sans-serif;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+#city-select {
+    padding: 8px 12px;
+    margin-left: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+}
+
+.city-title {
+    margin-top: 35px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.property-count {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.property-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.property-card h3 {
+    margin-top: 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.property-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.property-card .rent {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+}
+
+.message {
+    padding: 20px 0;
+    color: #777;
+}
+
+.error {
+    padding: 20px 0;
+    color: #dc3545;
+}
+```
